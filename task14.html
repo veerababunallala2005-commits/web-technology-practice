@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+          background-color: beige;
+        }
+        h1{
+            text-align: center;
+            background-color: darkcyan;
+        }
+        h2{
+            text-align: center;
+            color: rgb(168, 50, 50);
+        }
+        label{
+            font-weight: bold;
+            font-size: large;
+        }
+        input[type="text"],input[type="email"]{
+            height: 1cm;
+            width: 20cm;
+        }
+        input[type="radio"]{
+            height: fit-content;
+        }
+        button[type="submit"]{
+            height: 1cm;
+            width: 20cm;
+           padding: 2px;
+           background-color: green;
+           color: aliceblue;
+        }
+
+        button[type="reset"]{
+            height: 1cm;
+            width: 20cm;
+           padding: 2px;
+           background-color: grey;
+           color: aliceblue;
+        }
+        form{
+            background-color: rgb(230, 163, 174);
+            padding: 40px;
+            margin-left: auto;
+            margin-right: auto;
+            height: auto;
+            background-size: cover;
+            height: 25cm;
+            width: 25cm;
+        }
+        select ,input[type="date"]{
+            height: 25px;
+            width: 5cm;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>ONLINE MOVIE TICKET BOOKING
+        <br>
+    Book Your Favourite Movie Tickets Online!</h1>
+    <form action="su.html">
+        <h2>Ticket Booking Form</h2>
+        <br>
+        <label for="">Customer Name:</label>
+        <br><br>
+        <input type="text" name="" id="" placeholder="Enter Your Name">
+        <br><br>
+         <label for="">Email ID::</label>
+        <br><br>
+        <input type="email" name="" id="" placeholder="Enter your Email ID:" required>
+        <br><br>
+         <label for=" movies">Select Movies:</label>
+        <br><br>
+         <select name="movies" id="">
+            <option value="">Select Movies</option>
+            <option value="">Pushpa</option>
+            <option value="">OG</option>
+            <option value="">Little hearts</option>
+            <option value="">ENE Repeat</option>
+            <option value="">Original</option>
+            <option value="">OM</option>
+         </select>
+         <br><br>
+         <label for="">Date</label>
+         <br><br>
+         <input type="date" name="" id="" required>
+         <br><br>
+         <label for="">Show Times</label>
+         <br>
+         <input type="radio" name="Show Times" id="">Morning – 10:00 AM
+         <br>
+           <input type="radio" name="Show Times" id="">Afternoon – 1:30 PM
+           <br>
+             <input type="radio" name="Show Times" id="">Evening – 6:00 PM
+             <br>
+               <input type="radio" name="Show Times" id="">Night – 9:30 PM
+               <br><br>
+               <label for="">Seating preference</label>
+               <br><br>
+               <input type="checkbox" name="" id=""> Balcony
+               <br>
+                  <input type="checkbox" name="" id=""> Upper Balcony
+                  <br>
+                  <input type="checkbox" name="" id="">First class
+                  <br>
+                  <input type="checkbox" name="" id=""> Second class
+                  <br><br>
+               <label for="">Select Tickets</label>
+               <br><br>
+               <select name="" id="">
+                <option value="">select Tickets</option>
+                <option value="">1</option>
+                 <option value="">2</option>
+                  <option value="">3</option>
+                   <option value="">4</option>
+                    <option value="">5</option>
+               </select>
+               <br><br>
+               <button type="submit">BOOK TICKETS</button>
+               <br><br>
+               <button type="reset">Cancel</button>
+    </form>
+</body>
+</html>

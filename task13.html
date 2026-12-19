@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+          background-color: cadetblue;
+          border-radius: 10px;
+        }
+        h2{
+            margin-left: 10px;
+            
+        }
+        label{
+            font-size: medium;
+            font-weight: bold;
+        }
+      input[type="text"]{
+       height:1cm;
+       width: 25cm;
+       border-radius: 10px;
+      }
+       input[type="date"]{
+       height:1cm;
+       width: 10cm;
+       border-radius: 10px;
+      }
+       input[type="radio"]{
+       height:20px;
+       width: 20px;
+       border-radius: 10px;
+      }
+      body{
+        background-color: antiquewhite;
+        
+      }
+      form{
+        padding: 40px;
+        background-color: aliceblue;
+        margin-left: auto;
+        margin-right: auto;
+     width: 1050px;
+      }
+      button[type="submit"]{
+        margin-left: auto;
+        margin-right: auto;
+       background-color: blue;
+           height: 1cm;
+           width: 20cm;
+        padding: 5px;
+        padding-left: 5px;
+        padding-right: 10px;
+     
+      }
+      button[type="reset"]{
+        margin-left: auto;
+        margin-right: auto;
+        background-color: grey;
+           height: 1cm;
+           width: 20cm;
+        padding: 5px;
+        padding-left: 5px;
+        padding-right: 10px;
+     
+      }
+      select{
+        height: 1cm; width: 25cm;
+      }
+    </style>
+</head>
+<body>
+    <h1>JOB APPLICATION FORM
+<br>Start Your Career With Us!</h1>
+<form action="">
+     <h2>1. Personal Information</h2>
+     <br>
+    <label for="">Full Name</label>
+    <br>
+    <br>
+    <input type="text" placeholder="Enter Your FullName">
+    <br>
+    <br>
+     <label for="">Email Address</label>
+     <br>
+     <br>
+      <input type="text" placeholder="Enter Your Emailaddress">
+      <br>
+       <br>
+      <label for="">PhoneNumber</label>
+      <br>
+       <br>
+      <input type="text" placeholder="Enter Your PhoneNumber">
+      <br> <br>
+      <label for="">Date Of Birth</label>
+      <br> <br>
+      <input type="date" placeholder="Select Date">
+      <br>
+      <br>
+      <label for="">Gender</label>
+      <br> <br>
+      <input type="radio" name="Gender"> Male
+       <input type="radio" name="Gender"> Female
+        <input type="radio" name="Gender"> Others
+        <br><br>
+        <hr>
+        <h2>2. Educational Details</h2>
+        <label for="">Highest Qualification</label>
+        <br> <br>
+       <select name="Highest Qualification" id="">
+          <option value="">Select Qualification</option>
+        <option value="">10th</option>
+          <option value="">Intermediate</option>
+            <option value="">B.Tech</option>
+              <option value="">M.Tech</option>
+       </select>
+       <br>  <br><label for="">College Name</label>
+       <br> <br>
+       <input type="text" placeholder=" Enter College Name">
+       <br> <br><label for="">Department</label>
+       <br> <br>
+       <input type="text" placeholder="Enter Department Name">
+       <br> <br>
+       <hr>
+       <h2>3. Job Details</h2>
+       <br>
+       <label for="">Position Applying For</label>
+       <br> <br>
+       <select name="" id="">
+        <option value="">Select Job Role</option>
+        <option value="">Data Anayalst</option>
+        <option value="">Web Developer</option>
+       <option value="">Cyber Security</option>
+       </select>
+       <br> <br>
+    <label for="">Experience</label>
+    <br> <br>
+   <input type="radio" name="Experience">Fresher
+   <input type="radio" name="Experience"> Experienced
+   <br><br>
+   <label for="">Skills</label>
+   <br><br>
+   <input type="radio" name="Skills">Java
+  <input type="radio" name="Skills">Python
+  <input type="radio" name="Skills">Mysql
+  <input type="radio" name="Skills">Django
+  <br> <br>
+  <label for="">Expected Salary</label>
+  <br> <br>
+  <input type="text" placeholder="Enter Expected Salary">
+  <br> <br>
+  <hr>
+  <h2>4. Additional Information</h2>
+  <label for="">Upload Resume</label>
+  <br> <br>
+  <input type="file" name="Upload Resume" id="">
+  <br> <br>
+  <label for="">Address</label>
+  <br> <br><input type="text" placeholder="Enter Your Address">
+  <br> <br><input type="radio" name="" id="">
+  <label for="">I confirm that the information provided is correct.</label>
+  <br> <br>
+  <button type="submit">SUBMIT APPLICATION</button>
+  <br> <br>
+  <button type="reset">CLEAR FORM</button>
+  <br> <br>
+</form>
+  <h1>Thank You for Applying</h1>
+</body>
+</html>
